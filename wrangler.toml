@@ -9,4 +9,4 @@ binding = "ASSETS"
 [[d1_databases]]
 binding = "DB"
 database_name = "tienda-db"
-database_id = "150a6872-880b-451d-a120-fd76d0d0bc39"
+database_id = "fdd25e41-ef52-40c6-b5c7-e4674a07857f"
